@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Creative Digital</title>
+  <meta name="description" content="Leggi gli ultimi articoli e approfondimenti di Creative Digital: strategie, design e innovazione.">
+  <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <style>
+    .hero-gradient {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+    .btn-primary {
+      background: linear-gradient(to right, #667eea, #764ba2);
+      transition: all 0.3s ease;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    }
+    .post-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+  <!-- Header -->
+  <header class="fixed w-full bg-white shadow-sm z-50">
+    <div class="container mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+        <a href="index.html" class="text-2xl font-bold text-indigo-700">Creative<span class="text-indigo-500">Digital</span></a>
+        <nav class="hidden md:flex space-x-8">
+          <a href="index.html" class="hover:text-indigo-700 transition">Home</a>
+          <a href="servizi.html" class="hover:text-indigo-700 transition">Servizi</a>
+          <a href="portfolio.html" class="hover:text-indigo-700 transition">Portfolio</a>
+          <a href="chi-siamo.html" class="hover:text-indigo-700 transition">Chi Siamo</a>
+          <a href="blog.html" class="text-indigo-700 font-medium">Blog</a>
+          <a href="contatti.html" class="hover:text-indigo-700 transition">Contatti</a>
+        </nav>
+        <button class="md:hidden focus:outline-none" id="menu-toggle">
+          <i data-feather="menu"></i>
+        </button>
+      </div>
+      <!-- Mobile menu -->
+      <div class="md:hidden hidden mt-4" id="mobile-menu">
+        <div class="flex flex-col space-y-3">
+          <a href="index.html" class="hover:text-indigo-700 transition">Home</a>
+          <a href="servizi.html" class="hover:text-indigo-700 transition">Servizi</a>
+          <a href="portfolio.html" class="hover:text-indigo-700 transition">Portfolio</a>
+          <a href="chi-siamo.html" class="hover:text-indigo-700 transition">Chi Siamo</a>
+          <a href="blog.html" class="text-indigo-700 font-medium">Blog</a>
+          <a href="contatti.html" class="hover:text-indigo-700 transition">Contatti</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-gradient text-white pt-32 pb-20">
+    <div class="container mx-auto px-6 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold mb-6">Il nostro Blog</h1>
+      <p class="text-xl opacity-90 max-w-2xl mx-auto">Scopri le ultime novità, tendenze e consigli dal mondo digitale.</p>
+    </div>
+  </section>
+
+  <!-- Posts -->
+  <section class="py-20 bg-gray-50">
+    <div class="container mx-auto px-6 grid md:grid-cols-3 gap-8">
+      <div class="bg-white rounded-xl shadow-md overflow-hidden post-card transition" data-aos="fade-up">
+        <img src="http://static.photos/business/400x250/1" alt="Post 1" class="w-full h-auto ">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-2">Come creare un sito che converte</h3>
+          <p class="text-gray-600 mb-4">Guida pratica per migliorare l’esperienza utente e aumentare i risultati.</p>
+          <a href="#" class="text-indigo-600 font-medium hover:underline">Leggi di più →</a>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl shadow-md overflow-hidden post-card transition" data-aos="fade-up" data-aos-delay="100">
+        <img src="http://static.photos/business/400x250/2" alt="Post 2" class="w-full h-auto ">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-2">SEO: strategie vincenti</h3>
+          <p class="text-gray-600 mb-4">Le migliori tecniche per scalare i motori di ricerca e farti trovare.</p>
+          <a href="#" class="text-indigo-600 font-medium hover:underline">Leggi di più →</a>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl shadow-md overflow-hidden post-card transition" data-aos="fade-up" data-aos-delay="200">
+        <img src="http://static.photos/business/400x250/3" alt="Post 3" class="w-full h-auto ">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-2">Il futuro del digital marketing</h3>
+          <p class="text-gray-600 mb-4">Trend e previsioni che guideranno le strategie dei prossimi anni.</p>
+          <a href="#" class="text-indigo-600 font-medium hover:underline">Leggi di più →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="container mx-auto px-6">
+      <div class="grid md:grid-cols-4 gap-8">
+        <div>
+          <h3 class="text-xl font-bold mb-4">CreativeDigital</h3>
+          <p class="text-gray-400">Agenzia digitale specializzata in sviluppo software e graphic design.</p>
+          <div class="flex space-x-4 mt-6">
+            <a href="#" class="text-gray-400 hover:text-white transition"><i data-feather="facebook"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white transition"><i data-feather="twitter"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white transition"><i data-feather="instagram"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white transition"><i data-feather="linkedin"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Link veloci</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+            <li><a href="servizi.html" class="text-gray-400 hover:text-white transition">Servizi</a></li>
+            <li><a href="portfolio.html" class="text-gray-400 hover:text-white transition">Portfolio</a></li>
+            <li><a href="chi-siamo.html" class="text-gray-400 hover:text-white transition">Chi Siamo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Altre pagine</h4>
+          <ul class="space-y-2">
+            <li><a href="blog.html" class="text-gray-400 hover:text-white transition">Blog</a></li>
+            <li><a href="contatti.html" class="text-gray-400 hover:text-white transition">Contatti</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition">Privacy Policy</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition">Termini di servizio</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Contatti</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li class="flex items-start">
+              <i data-feather="map-pin" class="mr-2 mt-1 w-4 h-4"></i>
+              <span>Via Roma 123, 00100 Roma, Italia</span>
+            </li>
+            <li class="flex items-center">
+              <i data-feather="mail" class="mr-2 w-4 h-4"></i>
+              <span>info@creativedigital.it</span>
+            </li>
+            <li class="flex items-center">
+              <i data-feather="phone" class="mr-2 w-4 h-4"></i>
+              <span>+39 06 1234567</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+        <p>&copy; 2023 CreativeDigital. Tutti i diritti riservati.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    AOS.init({ duration: 800, easing: 'ease-in-out', once: true });
+    feather.replace();
+    // Mobile menu toggle
+    document.getElementById('menu-toggle').addEventListener('click', function() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
+
